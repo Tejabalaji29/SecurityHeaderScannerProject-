@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.local
+
+# Logs
+*.log
+
+# Generated reports
+reports/
+
+# IDE files
+.vscode/
+.idea/
+
+# Coverage
+coverage/
+
+# Build output
+dist/
+build/
